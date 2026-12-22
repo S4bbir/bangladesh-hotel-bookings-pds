@@ -1,0 +1,16 @@
+# Dependencies & build output
+web/node_modules/
+web/.next/
+web/out/
+
+# Large raw datasets (>100MB GitHub limit)
+dataset_raw/
+dataset_clean/
+*.zip
+
+# Office temp files & OS noise
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
