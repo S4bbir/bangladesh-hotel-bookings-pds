@@ -7,8 +7,8 @@
 
 ## Repository Structure
 
+- `dataset_raw/` — Original `Report_1_raw.csv.gz` and `Report_2_raw.csv.gz` (gzip-compressed to fit GitHub's 100 MB limit; readable directly via `pd.read_csv()`).
+- `dataset_clean/` — `Report_1_clean.csv.gz` and `Report_2_clean.csv.gz`.
 - `notebooks/` — Mid-term and Final Jupyter notebooks (`Hotel Project_mid.ipynb`, `Hotel_Project_final.ipynb`) plus the cleaned dataset split into 4 chunks (`report_chunks/report_part_001.csv` – `004.csv`).
-- `reports/` — Mid-term and Final project reports (`.docx`).
+- `reports/` — Mid-term report and Final project report (with live dashboard link).
 - `web/` — Next.js 15 interactive analytics dashboard and `/api/predict` room-rate estimator deployed to Vercel.
-
-> Note: Raw CSVs (`Report_1_raw.csv`, `Report_2_raw.csv`) and the 313 MB archive exceed GitHub's 100 MB single-file limit and are excluded. All 1,658,644 cleaned rows are included under `notebooks/report_chunks/`.

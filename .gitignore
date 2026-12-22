@@ -3,9 +3,7 @@ web/node_modules/
 web/.next/
 web/out/
 
-# Large raw datasets (>100MB GitHub limit)
-dataset_raw/
-dataset_clean/
+# Large archive (>100MB GitHub limit)
 *.zip
 
 # Office temp files & OS noise
