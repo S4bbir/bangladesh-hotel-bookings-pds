@@ -1,4 +1,4 @@
-# Bangladesh Hotel Bookings Analytics — PDS Final Project
+# Bangladesh Hotel Bookings Analytics - PDS Final Project
 
 **Live Interactive Dashboard:** https://bangladesh-hotel-analytics.vercel.app
 
